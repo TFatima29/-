@@ -1,0 +1,11 @@
+release/main.o
+release/board.o
+release/rules.o
+release/ai.o
+release/savemanager.o
+release/gamecontroller.o
+release/boardwidget.o
+release/mainwindow.o
+release/moc_gamecontroller.o
+release/moc_boardwidget.o
+release/moc_mainwindow.o

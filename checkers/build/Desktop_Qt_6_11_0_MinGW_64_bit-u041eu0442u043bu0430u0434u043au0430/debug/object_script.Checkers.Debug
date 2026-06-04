@@ -1,0 +1,11 @@
+debug/main.o
+debug/board.o
+debug/rules.o
+debug/ai.o
+debug/savemanager.o
+debug/gamecontroller.o
+debug/boardwidget.o
+debug/mainwindow.o
+debug/moc_gamecontroller.o
+debug/moc_boardwidget.o
+debug/moc_mainwindow.o
